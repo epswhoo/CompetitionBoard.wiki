@@ -14,15 +14,12 @@ Wenn nun der SourceCode in einer Cloud gespeichert wird, gibt es immer mindesten
 
 Zum Weiterentwickeln des SourceCodes wird er von der Cloud auf den eigenen Rechner runtergeladen, bearbeitet und schließlich wieder hochgeladen. Beide Verzeichnisse müssen regelmäßig synchronisiert werden. Folgende Aktionen gibt es
 
-|| '''Name''' || '''Beschreibung'''
-|- 
-| Checkout || lädt den SourceCode runter (wird nur einmal gemacht, danach bleibt der Code lokal)
-|-
-| Pull || holt die aktuellste Version, d.h. alle Änderungen, die andere in der Zwischenzeit gemacht haben
-|-
-| Commit || markiert die eigenen Änderungen, die hochgeladen werden sollen
-|-
-| Push || lädt die gemachten Änderungen hoch (Diesen Schritt gibt es nur bei Git, nicht bei SVN)
+| '''Name''' | '''Beschreibung'''|
+| --- | --- | 
+| Checkout | lädt den SourceCode runter (wird nur einmal gemacht, danach bleibt der Code lokal)|
+| Pull | holt die aktuellste Version, d.h. alle Änderungen, die andere in der Zwischenzeit gemacht haben|
+| Commit | markiert die eigenen Änderungen, die hochgeladen werden sollen|
+| Push | lädt die gemachten Änderungen hoch (Diesen Schritt gibt es nur bei Git, nicht bei SVN)|
 
 Es gibt noch mehr Aktionen. Aber diese sollen hier erstmal reichen.
 
