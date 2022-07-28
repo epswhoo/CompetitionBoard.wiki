@@ -15,7 +15,7 @@ Wenn nun der SourceCode in einer Cloud gespeichert wird, gibt es immer mindesten
 Zum Weiterentwickeln des SourceCodes wird er von der Cloud auf den eigenen Rechner runtergeladen, bearbeitet und schließlich wieder hochgeladen. Beide Verzeichnisse müssen regelmäßig synchronisiert werden. Folgende Aktionen gibt es
 
 {| class="wikitable"
-! Name ! Beschreibung
+! Name !! Beschreibung
 |- 
 | Checkout || lädt den SourceCode runter (wird nur einmal gemacht, danach bleibt der Code lokal)
 |-
