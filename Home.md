@@ -1,1 +1,2 @@
-Welcome to the CompetitionBoard wiki!
+# [Warum_GitHub|Warum GitHub?]
+# Anforderungsanalyse
