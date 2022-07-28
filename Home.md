@@ -1,3 +1,3 @@
-[Warum Git?](Warum Git?)
+[Warum GitHub?](Warum GitHub?)
 
 # Anforderungsanalyse
