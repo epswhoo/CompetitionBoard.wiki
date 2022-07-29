@@ -8,7 +8,7 @@ Die Tafel benötigt ein Model ''Board''.
 * Dieses ''Board'' beinhaltet nach Punkt 2 der Anforderung einen Prüfungstitel ''CompetitionTitle'' (string).
 * Nach Punkt 3 der Anforderungen besitzt ''Board'' eine Liste von ''RnPs'' (IEnumerable<RnP>).
 
-| **Board**||
+| **Board**| |
 | **Name** | **Typ**|
 | --- | --- | 
 | CompetitionTitle | string|
