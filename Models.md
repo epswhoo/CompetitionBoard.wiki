@@ -1,3 +1,20 @@
+# Projekt
+
+Aus Punkt 1 der Anforderungen erhalten wir ein Desktop-Projekt mit einer View. Hierzu bietet sich in Visual-Studio ein WPF-, Web- oder ein MAUI-Projekt an. Um die neue Technologie MAUI kennenzulernen, werden wir ein MAUI-Projekt verwenden. Dazu benötigen wir für die Models MAUI-Bibliotheken.
+
+# Board
+
+Die Tafel benötigt ein Model ''Board''. Dieses ''Board'' beinhaltet nach Punkt 2 der Anforderung einen Prüfungstitel ''CompetitionTitle'' und nach Punkt 3 der Anforderungen eine Liste von ''RnP''.
+
+->Tabelle
+
+# RnP
+
+Nach Punkt 3 benötigt ein ''RnP'' eine Kopfnummer ''HorseNo''. Nach Punkt 4 der Anforderungen benötigt ein ''RnP'' eine Reihenfolgenposition ''Order'' und eine eindeutige ID ''ID''. Nach Punkt 7 der Anforderungen besitzt ein ''RnP'' einen Status ''Status''. Nach Punkt 8 der Anforderungen besitzt ein ''RnP'' einen Marker ''IsDisqualificated'', der angibt, ob er disqualifiziert ist, und ein Note ''Mark''. 
+
+Nach Punkt 8 der Anforderungen besitzt ein ''RnP'' einen Marker ''IsDisqualificated'', der angibt, ob er disqualifiziert ist, und ein Note ''Mark''. 
+
+
 # Anforderung
 1. Die Tafel soll digitalisiert werden.
 2. Der Prüfungstitel ist editierbar und sichtbar.
