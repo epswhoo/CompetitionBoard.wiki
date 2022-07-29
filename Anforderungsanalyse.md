@@ -23,6 +23,8 @@ Bild mit Tafel am Anfang
 
 [[https://github.com/epswhoo/CompetitionBoard.wiki/images/BoardFinished.png|alt=octocat]]
 
+[[https://github.com/epswhoo/CompetitionBoard.wiki/images/BoardFinished2.png|alt=octocat]]
+
 2. Anschließend wird die Tabelle nochmal korrigiert, falls es einen Tippfehler gab oder falls eine Nummer zuviel oder zwenig eingetragen wurde.
 3. Erscheinen nun die Reiter auf den Abreiteplätzen, so wird das an der Tafel mit einem Punkt in der Statusspalte markiert.
 4. Werden nun R+P ins Vorbereitungsviereck geschickt, so erhalten sie zwei Punkte in der Statusspalte.
