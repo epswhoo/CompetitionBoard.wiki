@@ -19,7 +19,7 @@ Damit die Reiter beim Abreiten einschätzen können, wieviel Zeit sie noch bis z
 
 1. Zunächst wird der Name der Prüfung auf die Tafel geschrieben. Danach wird auf der Tafel eine Liste mit drei Spalten angelegt. In Jede Zeile werden die Kopfnummern der Pferde eingetragen, die an der Prüfung teilnehmen. Dabei kann eine mehrmals eingetragen werden, wenn z.B. zwei Reiter mit dem selben Pferd antreten. In der ersten Spalte wird später der Status eingetragen, in der zweiten jetzt schon die Kopfnummer und in der letzten später die Note.
 
-[[https://github.com/epswhoo/CompetitionBoard/wiki/images/BoardStart.png|width=400px]]
+[[https://github.com/epswhoo/CompetitionBoard/wiki/images/BoardStart.png|width=500px]]
 
 2. Anschließend wird die Tabelle nochmal korrigiert, falls es einen Tippfehler gab oder falls eine Nummer zuviel oder zwenig eingetragen wurde.
 3. Erscheinen nun die Reiter auf den Abreiteplätzen, so wird das an der Tafel mit einem Punkt in der Statusspalte markiert.
@@ -28,11 +28,11 @@ Damit die Reiter beim Abreiten einschätzen können, wieviel Zeit sie noch bis z
 6. Hat ein R+P die Prüfung abgeschlossen, so wird es doppel druchgestrichen.
 7. Ist die Note bekannt, so wird die Note im Feld Note eingetragen.
 
-[[https://github.com/epswhoo/CompetitionBoard/wiki/images/BoardInProgress.png|alt=octocat|width=400px]]
+[[https://github.com/epswhoo/CompetitionBoard/wiki/images/BoardInProgress.png|alt=octocat|width=500px]]
 
 8. Sind alle R+P die Prüfung geritten, so wird die Platzierung bekannt gegeben. Ist ein R+P platziert, so wird die Note umkreist.
 
-[[https://github.com/epswhoo/CompetitionBoard/wiki/images/BoardFinished.png|width=400px]]
+[[https://github.com/epswhoo/CompetitionBoard/wiki/images/BoardFinished.png|width=500px]]
 
 # Anforderung
 1. Die Tafel soll digitalisiert werden.
