@@ -6,40 +6,40 @@ Aus Punkt 1 der Anforderungen erhalten wir ein Desktop-Projekt mit einer View. H
 
 Die Tafel benötigt ein Model ''Board''. 
 * Dieses ''Board'' beinhaltet nach Punkt 2 der Anforderung einen Prüfungstitel ''CompetitionTitle'' (string).
-* Nach Punkt 3 der Anforderungen besitzt ''Board'' eine Liste von ''RnPs'' (IEnumerable<RnP>).
+* Nach Punkt 3 der Anforderungen besitzt ''Board'' eine Liste von ''RnHs'' (IEnumerable<RnH>).
 
 | **Board**| |
 | --- | --- | 
 | **Name** | **Typ**|
 | CompetitionTitle | string|
-| RnPs | IEnumerable<RnP>|
+| RnPs | IEnumerable<RnH>|
 
-# RnP
+# RnH
 
-* Nach Punkt 3 benötigt ein ''RnP'' eine Kopfnummer ''HorseNo'' (integer).
-* Nach Punkt 4 der Anforderungen benötigt ein ''RnP'' eine Reihenfolgenposition ''Order'' (integer) und eine eindeutige ID ''ID'' (interger).
-* Nach Punkt 7 der Anforderungen besitzt ein ''RnP'' einen Status ''Status'' (Enum RnPStatus). 
-* Nach Punkt 9 der Anforderungen besitzt ein ''RnP'' ein Note ''Mark'' (double). 
-* Nach Punkt 12 der Anforderungen besitzt ein ''RnP'' einen Marker ''IsDisqualificated'' (bool), der angibt, ob er disqualifiziert ist.
-* Nach Punkt 13 der Anforderungen besitzt ein ''RnP'' einen Marker ''IsRanked'' (bool), der angibt, ob er platziert ist.
+* Nach Punkt 3 benötigt ein ''RnH'' eine Kopfnummer ''HorseNo'' (integer).
+* Nach Punkt 4 der Anforderungen benötigt ein ''RnH'' eine Reihenfolgenposition ''Order'' (integer) und eine eindeutige ID ''ID'' (interger).
+* Nach Punkt 7 der Anforderungen besitzt ein ''RnH'' einen Status ''Status'' (Enum RnHStatus). 
+* Nach Punkt 9 der Anforderungen besitzt ein ''RnH'' ein Note ''Mark'' (double). 
+* Nach Punkt 12 der Anforderungen besitzt ein ''RnH'' einen Marker ''IsDisqualificated'' (bool), der angibt, ob er disqualifiziert ist.
+* Nach Punkt 13 der Anforderungen besitzt ein ''RnH'' einen Marker ''IsRanked'' (bool), der angibt, ob er platziert ist.
 
-| **Board**| |
+| **RnH**| |
 | --- | --- | 
 | **Name** | **Typ**|
 | HorseNo| integer|
 | ID| integer|
 | Order| integer|
-| Status| RnPStatus|
+| Status| RnHStatus|
 | Mark| double|
 | IsDisqualificated| bool|
 | IsRanked| bool|
 
-# RnPStatus
+# RnHStatus
 
-* Nach Punkt 8 der Anforderungen besitzt ein ''RnPStatus'' die Fälle: noch nicht da, auf Abreiteplatz, in Vorbereitungsviereck, in Prüfungsviereck, Prüfung abgeschlossen. Der Default-Status ist: noch nicht da.
+* Nach Punkt 8 der Anforderungen besitzt ein ''RnHStatus'' die Fälle: noch nicht da, auf Abreiteplatz, in Vorbereitungsviereck, in Prüfungsviereck, Prüfung abgeschlossen. Der Default-Status ist: noch nicht da.
 
-| **RnPStatus**| |
-| --- | --- | 
+| **RnHStatus**|
+| --- | 
 | **States** |
 | NotPresent |
 | WarmUp |
