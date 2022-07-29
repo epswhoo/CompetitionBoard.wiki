@@ -9,8 +9,8 @@ Die Tafel benötigt ein Model ''Board''.
 * Nach Punkt 3 der Anforderungen besitzt ''Board'' eine Liste von ''RnPs'' (IEnumerable<RnP>).
 
 | **Board**| |
-| **Name** | **Typ**|
 | --- | --- | 
+| **Name** | **Typ**|
 | CompetitionTitle | string|
 | RnPs | IEnumerable<RnP>|
 
