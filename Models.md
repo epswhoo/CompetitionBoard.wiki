@@ -19,14 +19,30 @@ Die Tafel benötigt ein Model ''Board''.
 * Nach Punkt 3 benötigt ein ''RnP'' eine Kopfnummer ''HorseNo'' (integer).
 * Nach Punkt 4 der Anforderungen benötigt ein ''RnP'' eine Reihenfolgenposition ''Order'' (integer) und eine eindeutige ID ''ID'' (interger).
 * Nach Punkt 7 der Anforderungen besitzt ein ''RnP'' einen Status ''Status'' (Enum RnPStatus). 
-
--> Tabelle
 * Nach Punkt 9 der Anforderungen besitzt ein ''RnP'' ein Note ''Mark'' (double). 
 * Nach Punkt 12 der Anforderungen besitzt ein ''RnP'' einen Marker ''IsDisqualificated'' (bool), der angibt, ob er disqualifiziert ist.
 * Nach Punkt 13 der Anforderungen besitzt ein ''RnP'' einen Marker ''IsRanked'' (bool), der angibt, ob er platziert ist.
 
--> Tabelle
+| **Board**| |
+| --- | --- | 
+| **Name** | **Typ**|
+| HorseNo| integer|
+| ID| integer|
+| Order| integer|
+| Status| RnPStatus|
+| Mark| double|
+| IsDisqualificated| bool|
+| IsRanked| bool|
 
 # RnPStatus
 
 * Nach Punkt 8 der Anforderungen besitzt ein ''RnPStatus'' die Fälle: noch nicht da, auf Abreiteplatz, in Vorbereitungsviereck, in Prüfungsviereck, Prüfung abgeschlossen. Der Default-Status ist: noch nicht da.
+
+| **RnPStatus**| |
+| --- | --- | 
+| **States** |
+| NotPresent |
+| WarmUp |
+| OnPreparationField |
+| OnCompetitionField |
+| CompetitionDone |
