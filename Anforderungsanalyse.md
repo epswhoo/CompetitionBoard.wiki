@@ -35,7 +35,7 @@ Bild mit allen mit zur Hälfte abgeschlossener Prüfung
 Bild mit Platzierungen
 
 # Anforderung
-1. Die Tabelle soll digitalisiert werden.
+1. Die Tafel soll digitalisiert werden.
 2. Der Prüfungstitel ist editierbar und sichtbar.
 3. Mit Hilfe einer Liste von Kopfnummer kann die Tabelle erstellt werden.
 4. In ieder Zeile muss eine neue Kopfnummer davor und danach eintragbar sein.
