@@ -15,6 +15,8 @@ Die Tafel benötigt ein Model ''Board''.
 * Nach Punkt 3 benötigt ein ''RnP'' eine Kopfnummer ''HorseNo'' (integer).
 * Nach Punkt 4 der Anforderungen benötigt ein ''RnP'' eine Reihenfolgenposition ''Order'' (integer) und eine eindeutige ID ''ID'' (interger).
 * Nach Punkt 7 der Anforderungen besitzt ein ''RnP'' einen Status ''Status'' (Enum RnPStatus). 
+
+-> Tabelle
 * Nach Punkt 9 der Anforderungen besitzt ein ''RnP'' ein Note ''Mark'' (double). 
 * Nach Punkt 12 der Anforderungen besitzt ein ''RnP'' einen Marker ''IsDisqualificated'' (bool), der angibt, ob er disqualifiziert ist.
 * Nach Punkt 13 der Anforderungen besitzt ein ''RnP'' einen Marker ''IsRanked'' (bool), der angibt, ob er platziert ist.
