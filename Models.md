@@ -42,7 +42,7 @@ Die Tafel benötigt ein Model ''Board''.
 | --- | 
 | **States** |
 | NotPresent |
-| WarmUp |
+| OnWarmUpField |
 | OnPreparationField |
 | OnCompetitionField |
 | CompetitionDone |
