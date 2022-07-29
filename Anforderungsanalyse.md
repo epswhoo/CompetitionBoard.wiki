@@ -21,7 +21,7 @@ Damit die Reiter beim Abreiten einschätzen können, wieviel Zeit sie noch bis z
 
 Bild mit Tafel am Anfang
 
-[[https://github.com/epswhoo/CompetitionBoard.wiki/images/BoardFinished.png|alt=octocat]]
+[[https://github.com/epswhoo/CompetitionBoard/wiki/images/BoardFinished.png|alt=octocat]]
 
 [[https://github.com/epswhoo/CompetitionBoard.wiki/images/BoardFinished2.png|alt=octocat]]
 
