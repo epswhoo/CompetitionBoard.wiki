@@ -6,9 +6,13 @@ Aus Punkt 1 der Anforderungen erhalten wir ein Desktop-Projekt mit einer View. H
 
 Die Tafel benötigt ein Model ''Board''. 
 * Dieses ''Board'' beinhaltet nach Punkt 2 der Anforderung einen Prüfungstitel ''CompetitionTitle'' (string).
-* Nach Punkt 3 der Anforderungen besitzt ''Board'' eine Liste von ''RnP'' (IEnumerable<RnP>).
+* Nach Punkt 3 der Anforderungen besitzt ''Board'' eine Liste von ''RnPs'' (IEnumerable<RnP>).
 
--> Tabelle
+| **Board**||
+| **Name** | **Typ**|
+| --- | --- | 
+| CompetitionTitle | string|
+| RnPs | IEnumerable<RnP>|
 
 # RnP
 
