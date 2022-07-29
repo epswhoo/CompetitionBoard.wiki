@@ -1,4 +1,4 @@
-# SourceCode-Verwaltung
+# Versionsverwaltung für Dateien
 
 Um den SourceCode gemeinsam zu bearbeiten wird er in eine Cloud geladen und ein SourceCode-Manager verwendet, um ihn runter- und hochzuladen.
 
@@ -31,6 +31,6 @@ Beide Tools haben eine Dateihistorie. D.h. man kann jederzeit alte Dateiversione
 
 Neben der Entwicklung der Software ist eine Dokumentation der Anforderungen und Aufbau und Bemerkungen zur Software notwendig. GitHub liefert ebenfalls ein Wiki, das für die Dokumentation verwendet wird.
 
-# Aufgaben-Management
+# Projekt-Management
 
 In der Entwicklung einer Sache (hier Software) wird das gesamte Problem in viele kleine Teilprobleme zerlegt und die kleinen Teilprobleme nach und nach abgearbeitet. Außerdem kann dann besser abgeschätzt werden, in welchen Zeitrahmen welches Feature umgesetzt werden kann. Hier bietet GitHub ebenfalls schon ein Board. Die Aufgabenverwaltung in GitHub ist allerdings nicht so übersichtlich. Deshalb verwenden wir für eine bessere Übersicht das Extension-Tool ZenHub für GitHub. ZenHub ist ein Tool für Projektmanagement. Hier werden die Aufgaben auch visuell nach Status getrennt. Es gibt geplante, in Bearbeitung, in Test und abgeschlossene Aufgaben. 
