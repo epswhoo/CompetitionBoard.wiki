@@ -8,4 +8,4 @@
 
 [[Datenbank|Datenbank]]
 
-[[Programmiersprache und Entwicklungsumgebung|Programmiersprache_und_Entwicklungsumgebung]]
+[[Programmiersprache und Entwicklungsumgebung|Programmiersprache und Entwicklungsumgebung]]
