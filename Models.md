@@ -1,6 +1,6 @@
 # Projekt
 
-Aus Punkt 1 der Anforderungen erhalten wir ein Desktop-Projekt mit einer View.
+Aus Punkt 1 der Anforderungen erhalten wir ein Desktop- oder eine Web-Anwendung mit einer View.
 
 # Board
 
