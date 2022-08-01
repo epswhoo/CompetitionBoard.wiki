@@ -16,7 +16,7 @@ Da mehrere Anwender gleichzeitig auf die Tabelle zugreifen und sie verändern, w
   * der *RnHsDBSvc* einen Fehlercode zurückgibt.
 
  
-* Nach Punkt 5 der Anforderungen kann der *RnHsRepoSvc* den *RnHsDBSvc* verwenden, um ein *RnH* zu editieren.<sup>(1)</sup> Die Aktion kann nicht ausgeführt werden, wenn
+* Nach Punkt 5 und anderen Punkten der Anforderungen kann der *RnHsRepoSvc* den *RnHsDBSvc* verwenden, um ein *RnH* zu editieren.<sup>(1)</sup> Die Aktion kann nicht ausgeführt werden, wenn
   * eine Note eingetragen und 
     * die Note nicht zwischen 0.0 und 10.0 liegt;
     * der Status nicht auf *CompetitionDone* steht;
@@ -34,7 +34,9 @@ Da mehrere Anwender gleichzeitig auf die Tabelle zugreifen und sie verändern, w
 
 # RnHsDBSvc
 
-* Nach Punkt 3 der Anforderungen kann der *RnHsDBSvc* einen RnH hinzufügen, editieren und löschen. Kann die Aktion nicht ausgeführt werden, so wird ein Fehlercode zurückgegeben.
+* Nach Punkt 3 und anderen Punkten der Anforderungen kann der *RnHsDBSvc* einen RnH hinzufügen, editieren und löschen.<sup>(1)</sup>
 
-* Nach Punkt 4 der Anforderungen kann der *RnHsDBSvc* zu einer gegebenen Reihenfolgeposition die Reihenfolgeposition alle anderen *RnH*, deren Reihenfolgeposition größer oder gleich sind, um eins erhöhen. Kann die Aktion nicht ausgeführt werden, so wird ein Fehlercode zurückgegeben.
+* Nach Punkt 4 und anderen Punkten  der Anforderungen kann der *RnHsDBSvc* zu einer gegebenen Reihenfolgeposition die Reihenfolgeposition alle anderen *RnH*, deren Reihenfolgeposition größer oder gleich sind, um eins erhöhen.<sup>(1)</sup>
 
+
+<sup>(1)</sup> Kann die Aktion nicht ausgeführt werden, so wird ein Fehlercode zurückgegeben.
