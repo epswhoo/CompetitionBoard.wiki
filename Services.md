@@ -38,5 +38,3 @@ Da mehrere Anwender gleichzeitig auf die Tabelle zugreifen und sie verändern, w
 
 * Nach Punkt 4 der Anforderungen kann der *RnHsDBSvc* zu einer gegebenen Reihenfolgeposition die Reihenfolgeposition alle anderen *RnH*, deren Reihenfolgeposition größer oder gleich sind, um eins erhöhen. Kann die Aktion nicht ausgeführt werden, so wird ein Fehlercode zurückgegeben.
 
-
-<sup>(1)</sup> Kann die Aktion nicht ausgeführt werden, so wird ein Fehlercode zurückgegeben.
