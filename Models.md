@@ -1,6 +1,6 @@
 # Projekt
 
-Aus Punkt 1 der Anforderungen erhalten wir ein Desktop-Projekt mit einer View. Hierzu bietet sich in Visual-Studio ein WPF-, Web- oder ein MAUI-Projekt an. Um die neue Technologie MAUI kennenzulernen, werden wir ein MAUI-Projekt verwenden. Dazu benötigen wir für die Models MAUI-Bibliotheken.
+Aus Punkt 1 der Anforderungen erhalten wir ein Desktop-Projekt mit einer View.
 
 # Board
 
