@@ -26,8 +26,8 @@ Folgende Funktionen sind hier möglich
 
 | **Icon**| **Funktionstyp** | **Funktion** |
 | --- | --- | --- |
-| [[https://github.com/epswhoo/CompetitionBoard/wiki/images/Edit.jpg]] | Button | App wechselt in den View-Modus nicht gespeicherte Informationen gehen verloren |
-| [[https://github.com/epswhoo/CompetitionBoard/wiki/images/Add.jpg]] | Button | Die aktuelle Liste wird gelöscht und mit Hilfe eines strings wird eine neue Liste erstellt |
+| [[https://github.com/epswhoo/CompetitionBoard/wiki/images/Edit.jpg]] | Button | App wechselt in den View-Modus nicht gespeicherte Informationen gehen verloren, da die Liste nochmal neu geladen wird. |
+| [[https://github.com/epswhoo/CompetitionBoard/wiki/images/Add.jpg]] | Button | Die aktuelle Liste wird gelöscht und mit Hilfe eines Strings wird eine neue Liste erstellt |
 | [[https://github.com/epswhoo/CompetitionBoard/wiki/images/RankedActived.png]] | Button | Einen Ranking kann hinzugefügt werden |
 | [[https://github.com/epswhoo/CompetitionBoard/wiki/images/Delete.png]] | Button | Die aktuelle Liste wird gelöscht |
 | [[https://github.com/epswhoo/CompetitionBoard/wiki/images/Close.jpg]] | Button | App wird geschlossen |
