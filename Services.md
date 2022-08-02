@@ -7,7 +7,7 @@ Da mehrere Anwender gleichzeitig auf die Tabelle zugreifen und sie verändern, w
 
 # RnHsRepoSvc
 
-* Nach Punkt 3 der Anforderungen kann der *RnHsRepoSvc* mit einer Liste an Kopfnummer eine Liste an RnHs erstellen und den *RnHsDBSvc* zum Speichern verwenden.<sup>(1)</sup> Die Aktion kann nicht ausgeführt werden, wenn
+* Nach Punkt 3 der Anforderungen kann der *RnHsRepoSvc* mit einem String als Liste an Kopfnummer eine Liste an RnHs erstellen und den *RnHsDBSvc* zum Speichern verwenden.<sup>(1)</sup> Die Aktion kann nicht ausgeführt werden, wenn
   * der *RnHsDBSvc* einen Fehlercode zurückgibt.
 
 
@@ -27,8 +27,12 @@ Da mehrere Anwender gleichzeitig auf die Tabelle zugreifen und sie verändern, w
   * platziert aktiv ist und keine Note eingetragen ist;
   * der *RnHsDBSvc* einen Fehlercode zurückgibt.
 
+* Nach Punkt 14 der Anforderungen kann der *RnHsRepoSvc* kann eine Midestnote angegeben werden und alle *RnH* mit höher oder gleicher Note werden als platziert markiert und mit dem *RnHsDBSvc* werden alle geänderten RnHs gespeichert.<sup>(1)</sup> Die Aktion kann nicht ausgeführt werden, wenn
+  * eine Mindestnote nicht zwischen 0.0 und 10.0 liegt;
+  * nicht alle RnHs entweder eine Note besitzen oder disqualifiziert sind;
+  * der *RnHsDBSvc* einen Fehlercode zurückgibt.
 
-* Nach Punkt 14 der Anforderungen kann der *RnHsRepoSvc* den *RnHsDBSvc* verwenden, um den Titel und alle *RnHs* zu löschen.<sup>(1)</sup> Die Aktion kann nicht ausgeführt werden, wenn
+* Nach Punkt 15 der Anforderungen kann der *RnHsRepoSvc* den *RnHsDBSvc* verwenden, um den Titel und alle *RnHs* zu löschen.<sup>(1)</sup> Die Aktion kann nicht ausgeführt werden, wenn
   * der *RnHsDBSvc* einen Fehlercode zurückgibt.
 
 
