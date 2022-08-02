@@ -8,8 +8,8 @@ Folgende Funktionen sind hier möglich
 
 | **Icon**| **Funktionstyp** | **Funktion** |
 | --- | --- | --- |
-| [[https://github.com/epswhoo/CompetitionBoard/wiki/images/EditButton.jpg]] | Button | App wechselt in den Edit-Modus |
-| [[https://github.com/epswhoo/CompetitionBoard/wiki/images/DeleteButton.jpg]] | Button | App wird geschlossen |
+| [[https://github.com/epswhoo/CompetitionBoard/wiki/images/Edit.jpg]] | Button | App wechselt in den Edit-Modus |
+| [[https://github.com/epswhoo/CompetitionBoard/wiki/images/Close.jpg]] | Button | App wird geschlossen |
 
 
 
@@ -26,11 +26,11 @@ Folgende Funktionen sind hier möglich
 
 | **Icon**| **Funktionstyp** | **Funktion** |
 | --- | --- | --- |
-| [[https://github.com/epswhoo/CompetitionBoard/wiki/images/EditButton.jpg]] | Button | App wechselt in den View-Modus nicht gespeicherte Informationen gehen verloren |
-| [[https://github.com/epswhoo/CompetitionBoard/wiki/images/RankedDeactive.jpg]] | Button | Die aktuelle Liste wird gelöscht und mit Hilfe eines strings wird eine neue Liste erstellt |
+| [[https://github.com/epswhoo/CompetitionBoard/wiki/images/Edit.jpg]] | Button | App wechselt in den View-Modus nicht gespeicherte Informationen gehen verloren |
+| [[https://github.com/epswhoo/CompetitionBoard/wiki/images/Add.jpg]] | Button | Die aktuelle Liste wird gelöscht und mit Hilfe eines strings wird eine neue Liste erstellt |
 | [[https://github.com/epswhoo/CompetitionBoard/wiki/images/RankedActived.png]] | Button | Einen Ranking kann hinzugefügt werden |
 | [[https://github.com/epswhoo/CompetitionBoard/wiki/images/Delete.png]] | Button | Die aktuelle Liste wird gelöscht |
-| [[https://github.com/epswhoo/CompetitionBoard/wiki/images/DeleteButton.jpg]] | Button | App wird geschlossen |
+| [[https://github.com/epswhoo/CompetitionBoard/wiki/images/Close.jpg]] | Button | App wird geschlossen |
 
 
 ## Items
@@ -38,7 +38,7 @@ Folgende Funktionen sind hier möglich
 
 | **Icon**| **Funktionstyp** | **Funktion** |
 | --- | --- | --- |
-| [[https://github.com/epswhoo/CompetitionBoard/wiki/images/RankedDeactive.jpg]] | Button | An dieser Stelle wird ein neues RnH hinzugefügt. Dieses wird direkt gespeichert |
+| [[https://github.com/epswhoo/CompetitionBoard/wiki/images/Add.jpg]] | Button | An dieser Stelle wird ein neues RnH hinzugefügt. Dieses wird direkt gespeichert |
 | [[https://github.com/epswhoo/CompetitionBoard/wiki/images/Save.jpg]] | Button | Das RnH wird gespeichert |
 | [[https://github.com/epswhoo/CompetitionBoard/wiki/images/Delete.png]] | Button | Das RnH wird gelöscht |
 | [[https://github.com/epswhoo/CompetitionBoard/wiki/images/DisActivated.jpg]] [[https://github.com/epswhoo/CompetitionBoard/wiki/images/DisDeactivated.png]] | CheckBox | Das RnH wird ist disqualifiziert/nicht disqualifiziert |
