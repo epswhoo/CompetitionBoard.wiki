@@ -1,7 +1,13 @@
-* [[Warum GitHub?|Warum GitHub]]
+[[Warum GitHub?|Warum GitHub]] 
 
-* [[Anforderungsanalyse|Anforderungsanalyse]]
+[[Anforderungsanalyse|Anforderungsanalyse]]
 
-* [[Models|Models]]
+[[Models|Models]]
 
-* [[Services|Services]]
+[[Services|Services]]
+
+[[View|View]]
+
+[[Datenbank|Datenbank]]
+
+[[Programmiersprache und Entwicklungsumgebung|Programmiersprache und Entwicklungsumgebung]]

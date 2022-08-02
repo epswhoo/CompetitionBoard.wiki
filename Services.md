@@ -1,15 +1,42 @@
-# Anforderung
-1. Die Tafel soll digitalisiert werden.
-2. Der Prüfungstitel ist editierbar und sichtbar.
-3. Mit Hilfe einer Liste von Kopfnummer kann die Tabelle erstellt werden.
-4. In ieder Zeile muss eine neue Kopfnummer davor und danach eintragbar sein.
-5. Jede Zeile muss editierbar sein.
-6. Jede Zeile muss löschbar sein.
-7. Jede Zeile hat einen Status. 
-8. Der Status hat die Fälle: noch nicht da, auf Abreiteplatz, in Vorbereitungsviereck, in Prüfungsviereck, Prüfung abgeschlossen. Der Default-Status ist: noch nicht da.
-9. Jede Zeile hat eine Note. 
-10. Die Note ist editierbar sein.
-11. Die Note ist ausgeblendet, solange sie noch nicht eingetragen wurde.
-12. Die Note muss auch den Status disqualifiziert haben können.
-13. Die Note kann als platziert markiert werden.
-14. Die gesamte Tabelle muss löschbar sein.
+Da mehrere Anwender gleichzeitig auf die Tabelle zugreifen und sie verändern, wird ein globaler Datenspeicherung mit Lese- und Schreibzugriff benötigt.
+
+# TitleDBSvc
+
+* Nach Punkt 2 der Anforderungen kann der *TitleRepoSvc* den Titel speichern, editieren und löschen.<sup>(1)</sup>
+
+
+# RnHsRepoSvc
+
+* Nach Punkt 3 der Anforderungen kann der *RnHsRepoSvc* mit einer Liste an Kopfnummer eine Liste an RnHs erstellen und den *RnHsDBSvc* zum Speichern verwenden.<sup>(1)</sup> Die Aktion kann nicht ausgeführt werden, wenn
+  * der *RnHsDBSvc* einen Fehlercode zurückgibt.
+
+
+* Nach Punkt 4 der Anforderungen kann der *RnHsRepoSvc* mit Angabe einer Reihenfolgenposition an dieser Position einen *RnH* einfügen. D.h. der *RnHsDBSvc* wird verwendet um Reihenfolge anzupassen. Anschließend wird der *RnHsDBSvc* verwendet, um das neue *RnH* einzufügen.<sup>(1)</sup> Die Aktion kann nicht ausgeführt werden, wenn
+  * die Reihenfolgenposition außerhalb der Liste der *RnHs* liegt;
+  * der *RnHsDBSvc* einen Fehlercode zurückgibt.
+
+ 
+* Nach Punkt 5 und anderen Punkten der Anforderungen kann der *RnHsRepoSvc* den *RnHsDBSvc* verwenden, um ein *RnH* zu editieren.<sup>(1)</sup> Die Aktion kann nicht ausgeführt werden, wenn
+  * eine Note eingetragen und 
+    * die Note nicht zwischen 0.0 und 10.0 liegt;
+    * der Status nicht auf *CompetitionDone* steht;
+    * disqualifiziert aktiviert ist;
+  * disqualifiziert ist und
+    * der Status nicht auf *CompetitionDone* steht;
+    * platziert aktiv ist;
+  * platziert aktiv ist und keine Note eingetragen ist;
+  * der *RnHsDBSvc* einen Fehlercode zurückgibt.
+
+
+* Nach Punkt 14 der Anforderungen kann der *RnHsRepoSvc* den *RnHsDBSvc* verwenden, um den Titel und alle *RnHs* zu löschen.<sup>(1)</sup> Die Aktion kann nicht ausgeführt werden, wenn
+  * der *RnHsDBSvc* einen Fehlercode zurückgibt.
+
+
+# RnHsDBSvc
+
+* Nach Punkt 3 und anderen Punkten der Anforderungen kann der *RnHsDBSvc* einen RnH hinzufügen, editieren und löschen.<sup>(1)</sup>
+
+* Nach Punkt 4 und anderen Punkten  der Anforderungen kann der *RnHsDBSvc* zu einer gegebenen Reihenfolgeposition die Reihenfolgeposition alle anderen *RnH*, deren Reihenfolgeposition größer oder gleich sind, um eins erhöhen.<sup>(1)</sup>
+
+
+<sup>(1)</sup> Kann die Aktion nicht ausgeführt werden, so wird ein Fehlercode zurückgegeben.
