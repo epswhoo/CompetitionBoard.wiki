@@ -48,4 +48,5 @@ Damit die Reiter beim Abreiten einschätzen können, wieviel Zeit sie noch bis z
 11. Die Note ist ausgeblendet, solange sie noch nicht eingetragen wurde.
 12. Die Note muss auch den Status disqualifiziert haben können.
 13. Die Note kann als platziert markiert werden.
-14. Die gesamte Tabelle muss löschbar sein.
+14. Es kann eine Mindestnote für Platzierungen eingegeben werden.
+15. Die gesamte Tabelle muss löschbar sein.
