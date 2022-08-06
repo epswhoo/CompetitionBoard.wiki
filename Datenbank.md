@@ -1,4 +1,4 @@
-Da mehrere Clients auf die gleichen Daten zugreifen, müssen die Daten global gesichert werden. Dazu eignet sich der MS SQL Server. Um den Server zu verwalten, wird das MS SQL Server Management Studio verwendet.
+Da mehrere Clients auf die gleichen Daten zugreifen, müssen die Daten global gesichert werden. Dazu eignet sich eine MS SQL Datenbank. Um auf die Datenbank zuzugreifen wird ein MS SQL Server verwendet. Um den Server zu verwalten wird das Verwaltungstool MS SQL Server Management Studio verwendet. 
 
 
 # Server installieren
@@ -8,6 +8,11 @@ Da mehrere Clients auf die gleichen Daten zugreifen, müssen die Daten global ge
 | --- | --- | 
 | MS SQL Server | string|
 | MS SQL Server Management Studio | IEnumerable<RnH>|
+
+
+1. Zuerst muss der MS SQL Server installiert werden.
+
+2. Danach wird das MS SQL Server Management Studio installiert. 
 
 
 # Server einrichten
