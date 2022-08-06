@@ -6,7 +6,7 @@ Da mehrere Clients auf die gleichen Daten zugreifen, müssen die Daten global ge
 
 | **Downloads**| |
 | --- | --- | 
-| MS SQL Server | string|
+| MS SQL Server | |
 | MS SQL Server Management Studio | IEnumerable<RnH>|
 
 
