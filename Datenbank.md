@@ -30,7 +30,7 @@ Damit man sich global auf die Daten einwählen kann, muss der Server das erlaube
 [[https://github.com/epswhoo/CompetitionBoard/wiki/images/ServerSicherheit.png|alt=octocat|width=500px]]
 
 
-## Neuer sql-Benutzer
+## Neuer Sql-Benutzer
 
 Nun müssen eine SQL-Server-Authentifizierungsanmeldung erstellt werden. D.h. es müssen User und PW eingetragen werden, mit denen auf die DB zugegriffen werden kann.
 
@@ -39,17 +39,13 @@ Nun müssen eine SQL-Server-Authentifizierungsanmeldung erstellt werden. D.h. es
 [[https://github.com/epswhoo/CompetitionBoard/wiki/images/Anmeldung.png|alt=octocat|width=500px]]
 
 
-NeueAnmeldung
-
-
-Neue sql-Anmeldedaten hinzufügen
-
-
 # DB einrichten
 
-Datenbank einrichten mit besitzer
+Nun muss die CompetitionBoardDB erstellt und der Besitzer mit den oben angelegten Anmeldung verknüpft werden.
 
-Testen der Anmeldung und Zugang zur DB.
+[[https://github.com/epswhoo/CompetitionBoard/wiki/images/NeueDB.png|alt=octocat|width=500px]]
+
+[[https://github.com/epswhoo/CompetitionBoard/wiki/images/NeueDBBesitzer.png|alt=octocat|width=500px]]
 
 
 # DB wiederherstellen
