@@ -52,6 +52,20 @@ Nun muss die CompetitionBoardDB erstellt und der Besitzer mit den oben angelegte
 
 # DB wiederherstellen
 
+Die Datenbankstruktur ist im Repository unter 
+
+`...`
+
+gespeichert. Die Datei muss lokal ins Verzeichnis
+
+`C:\Program Files\Microsoft SQL Server\MSSQL15.SQLEXPRESS\MSSQL\Backup`
+
+kopiert werden. Nun muss die DB mit dem MS SQL Server Management Studio wiederhergestellt werden.
+
+[[https://github.com/epswhoo/CompetitionBoard/wiki/images/DBWiederherstellen.png|alt=octocat|width=500px]]
+
+
+
 # Tabellen
 
 ## Titel
