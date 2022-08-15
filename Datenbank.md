@@ -47,6 +47,8 @@ Nun muss die CompetitionBoardDB erstellt und der Besitzer mit den oben angelegte
 
 [[https://github.com/epswhoo/CompetitionBoard/wiki/images/NeueDBBesitzer.png|alt=octocat|width=500px]]
 
+[[https://github.com/epswhoo/CompetitionBoard/wiki/images/NeueDBSpeichern.png|alt=octocat|width=500px]]
+
 
 # DB wiederherstellen
 
