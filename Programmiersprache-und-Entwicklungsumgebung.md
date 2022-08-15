@@ -14,7 +14,7 @@ Download-Link
 `https://visualstudio.microsoft.com/de/thank-you-downloading-visual-studio/?sku=Community&channel=Release&version=VS2022&source=VSLandingPage&cid=2030&passive=false`
 
 
-# Visual Studio 2022 Features
+# Visual Studio 2022 Workloads
 
 Mit dem Visual Studio Installer müssen folgende Features noch installiert werden.
 
