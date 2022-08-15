@@ -18,9 +18,6 @@ Download-Link
 
 Mit dem Visual Studio Installer müssen folgende Features noch installiert werden.
 
-> Tabelle
-
-
 [[https://github.com/epswhoo/CompetitionBoard/wiki/images/VSInstaller.png|alt=octocat|width=500px]]
 
 [[https://github.com/epswhoo/CompetitionBoard/wiki/images/VSInstallerAendern.png|alt=octocat|width=500px]]
