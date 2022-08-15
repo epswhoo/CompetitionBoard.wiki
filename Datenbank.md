@@ -22,6 +22,14 @@ Für das Einrichten der DB wird das MS SQL Server Management Studio verwendet.
 [[https://github.com/epswhoo/CompetitionBoard/wiki/images/MenueMSSMS.png|alt=octocat|width=500px]]
 
 ## Anmeldemodus
+
+Damit man sich global auf die Daten einwählen kann, muss der Server das erlauben. Das passiert, indem die Anmlwdung auf SQL-Serverauthentifizierung gestellt wird.
+
+[[https://github.com/epswhoo/CompetitionBoard/wiki/images/ServerEigenschaften.png|alt=octocat|width=500px]]
+
+[[https://github.com/epswhoo/CompetitionBoard/wiki/images/ServerSicherheit.png|alt=octocat|width=500px]]
+
+
 Ameldemodus auf Sql... umstellen
 
 ## Neuer sql-Benutzer
