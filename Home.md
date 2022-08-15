@@ -1,14 +1,14 @@
 [[Warum GitHub?|Warum GitHub]] 
 
-[[Anforderungsanalyse|Anforderungsanalyse]]
+* [[Anforderungsanalyse|Anforderungsanalyse]]
 
-  [[Models|Models]]
+ ** [[Models|Models]]
 
-  [[Services|Services]]
+ ** [[Services|Services]]
 
   [[View|View]]
 
-Technische Voraussetzungen
+* Technische Voraussetzungen
 
   [[Datenbank|Datenbank]]
 
