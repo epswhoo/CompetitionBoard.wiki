@@ -22,7 +22,7 @@ Implementierung
 
 * DBSvc
 
-* RnHRepoSvc
+* RnHsRepoSvc
 
 * ViewModels
 
