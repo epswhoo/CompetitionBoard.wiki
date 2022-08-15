@@ -4,7 +4,7 @@ Hierzu bietet sich ein WPF-, Web- oder ein MAUI-Projekt in C# an. Um die neue Te
 
 Download-Link
 
-``
+`https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/sdk-6.0.400-windows-x86-installer`
 
 
 # Visual Studio 2022 Community
