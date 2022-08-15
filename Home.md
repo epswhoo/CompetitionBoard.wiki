@@ -2,12 +2,14 @@
 
 [[Anforderungsanalyse|Anforderungsanalyse]]
 
-[[Models|Models]]
+  [[Models|Models]]
 
-[[Services|Services]]
+  [[Services|Services]]
 
-[[View|View]]
+  [[View|View]]
 
-[[Datenbank|Datenbank]]
+Technische Voraussetzungen
 
-[[Programmiersprache und Entwicklungsumgebung|Programmiersprache und Entwicklungsumgebung]]
+  [[Datenbank|Datenbank]]
+
+  [[Programmiersprache und Entwicklungsumgebung|Programmiersprache und Entwicklungsumgebung]]
