@@ -20,6 +20,9 @@ Mit dem Visual Studio Installer müssen folgende Features noch installiert werde
 
 > Tabelle
 
+
+VSInstaller
+
 > Bild mit MenuInstaller
 
 > Features
