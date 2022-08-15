@@ -38,5 +38,3 @@ Testen der Anmeldung und Zugang zur DB.
 Eine Tabelle mit einer Spalte und einer Zeile für Titel
 
 ## RnHs
-
-
