@@ -2,7 +2,7 @@
 
 * [[Anforderungsanalyse|Anforderungsanalyse]]
 
- ** [[Models|Models]]
+ * [[Models|Models]]
 
  ** [[Services|Services]]
 
