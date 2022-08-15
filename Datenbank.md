@@ -19,20 +19,6 @@ Download-Link
 
 
 
-
-| **Downloads**| |
-| --- | --- | 
-| MS SQL Server | |
-| MS SQL Server Management Studio | IEnumerable<RnH>|
-
-
-1. Zuerst muss der MS SQL Server installiert werden.
-
-2. Danach wird das MS SQL Server Management Studio installiert. 
-
-
-# Server einrichten
-
 ## Anmeldemodus
 Ameldemodus auf Sql... umstellen
 
