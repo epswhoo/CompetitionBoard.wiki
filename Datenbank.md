@@ -17,7 +17,9 @@ Download-Link
 
 # MS SQL Server einrichten
 
+Für das Einrichten der DB wird das MS SQL Server Management Studio verwendet.
 
+[[https://github.com/epswhoo/CompetitionBoard/wiki/images/MenueMSSMS.png|alt=octocat|width=500px]]
 
 ## Anmeldemodus
 Ameldemodus auf Sql... umstellen
