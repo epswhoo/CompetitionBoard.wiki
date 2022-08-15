@@ -21,10 +21,8 @@ Mit dem Visual Studio Installer müssen folgende Features noch installiert werde
 > Tabelle
 
 
-VSInstaller
+[[https://github.com/epswhoo/CompetitionBoard/wiki/images/VSInstaller.png|alt=octocat|width=500px]]
 
-> Bild mit MenuInstaller
+[[https://github.com/epswhoo/CompetitionBoard/wiki/images/VSInstallerAendern.png|alt=octocat|width=500px]]
 
-> Features
-
-
+[[https://github.com/epswhoo/CompetitionBoard/wiki/images/VSInstallerFeatures.png|alt=octocat|width=500px]]
