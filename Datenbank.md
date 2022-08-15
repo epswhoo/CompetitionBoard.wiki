@@ -34,9 +34,11 @@ Datenbank einrichten mit besitzer
 
 Testen der Anmeldung und Zugang zur DB.
 
-# Tabellen erstellen
+
+# DB wiederherstellen
+
+# Tabellen
 
 ## Titel
-Eine Tabelle mit einer Spalte und einer Zeile für Titel
 
 ## RnHs
