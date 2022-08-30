@@ -38,7 +38,7 @@ Nun müssen eine SQL-Server-Authentifizierungsanmeldung erstellt werden. D.h. es
 
 [[https://github.com/epswhoo/CompetitionBoard/wiki/images/Anmeldung.png|alt=octocat|width=500px]]
 
-Wichtig: Der Benutzer muss sich einmal anmelden und ein neues Passwort (es kann auch das gleiche wie das alte sein) vergeben. Erst jetzt wird die Anmeldung mit diesen Benutzerdaten funktionieren.
+Wichtig: Der Benutzer muss sich einmal mit MS SQL Management Studio anmelden und ein neues Passwort vergeben (es kann auch das gleiche wie das alte sein). Erst jetzt wird die Anmeldung mit dem C#-Client und diesen Benutzerdaten funktionieren.
 
 
 # DB einrichten
